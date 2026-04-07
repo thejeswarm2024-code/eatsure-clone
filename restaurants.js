@@ -43,25 +43,24 @@ const data = {
             img: "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
         }
     ],
-
     Mumbai: [
         {
             name: "Leopold Cafe",
             rating: 4.4,
             price: 900,
-            img: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+            img: "https://images.unsplash.com/photo-1552566626-52f8b828add9"
         },
         {
             name: "Bademiya",
             rating: 4.6,
             price: 600,
-            img: "https://images.unsplash.com/photo-1604908177522-4295f03a6f73"
+            img: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
         },
         {
             name: "Trishna",
             rating: 4.7,
             price: 2000,
-            img: "https://images.unsplash.com/photo-1546069901-eacef0df6022"
+            img: "https://images.unsplash.com/photo-1544025162-d76694265947"
         }
     ],
     Delhi: [
@@ -173,7 +172,7 @@ list.forEach(item => {
     const div = document.createElement("div");
     div.className = "card";
     div.innerHTML = `
-        <img src="${item.img}">
+        <img src="${item.img}" onerror="this.src='https://via.placeholder.com/300'">
         <div class="card-body">
             <div class="name">${item.name}</div>
             <div class="rating">⭐ ${item.rating}</div>
