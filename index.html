@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatSure</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="eatsure.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="splash">
+        <div class="splash-content">
+            <img src="EatSure.jpg" alt="logo">
+            <h1>EatSure</h1>
+        </div>
+    </div>
+    <div id="cartToast" class="cart-toast"></div>
+    <header>
+        <div class="nav-bar">
+            <div class="nav">
+                <div class="logo">
+                    <a href="#">
+                        <img src="EatSure.jpg" class="logo-click">
+                    </a>
+                    <div class="logo-2">
+                        <a href="#" class="other"> Other</a>
+                        <div class="location-dropdown" id="locationDropdown">
+                            <input type="text" placeholder="Enter locality or street name">
+
+                            <div class="gps-option">
+                                <i class="fa-solid fa-location-crosshairs"></i>
+                                Use Current Location Using GPS
+                            </div>
+                            <div class="loc-message">
+                                <h3>Choose your location!</h3>
+                                <p>And explore delicious menu near your location!</p>
+                            </div>
+                        </div>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </div>
+                </div>
+                <div class="options">
+                    <div class="b">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="searchInput" placeholder="Search">
+                    </div>
+                    <div class="b">
+                        <i class="fa-solid fa-percent"></i>
+                        <p class="x">Offers <sup>NEW</sup></p>
+                    </div>
+                    <div class="b" id="helpBtn">
+                        <i class="fa-solid fa-bowling-ball"></i>
+                        <p class="x">Help</p>
+                    </div>
+                    <div class="b">
+                        <i class="fa-regular fa-user"></i>
+                        <p class="x">Sign In</p>
+                    </div>
+                    <div class="b" id="cartBtn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <p class="x">Cart (<span id="cart-count">0</span>)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="head">
+                <h1>Restaurants with online food delivery in Chhindwara</h1>
+            </div>
+            <div class="btns">
+                <button class="filter">Filter<i class="fa-solid fa-filter"></i></button>
+                <div class="sort-container">
+                    <button class="sort">Sort By <i class="fa-solid fa-angle-down"></i></button>
+
+                    <div class="sort-dropdown" id="sortDropdown">
+                        <p data-sort="rating">Rating: High to Low</p>
+                        <p data-sort="low">Cost: Low to High</p>
+                        <p data-sort="high">Cost: High to Low</p>
+                    </div>
+                </div>
+                <button>Fast Delivery</button>
+                <button>Ratings 4.0+</button>
+                <button>Pure Veg</button>
+                <button>Offers</button>
+                <button>Rs. 300-Rs.600</button>
+                <button>Less than Rs.300</button>
+            </div>
+            <div class="cards"></div>
+        </div>
+
+
+        <div class="txt-area">
+            <div class="cities-area">
+                <h1>Best Places to Eat Across Cities</h1>
+            </div>
+            <div class="restaurants">
+                <button class="btn-text" data-city="Bangalore">Best Restaurants in Bangalore</button>
+                <button class="btn-text" data-city="Pune">Best Restaurants in Pune</button>
+                <button class="btn-text" data-city="Mumbai">Best Restaurants in Mumbai</button>
+                <button class="btn-text" data-city="Delhi">Best Restaurants in Delhi</button>
+                <button class="btn-text" data-city="Hyderabad">Best Restaurants in Hyderabad</button>
+                <button class="btn-text" data-city="Kolkata">Best Restaurants in Kolkata</button>
+                <button class="btn-text" data-city="Chennai">Best Restaurants in Chennai</button>
+                <button class="btn-text" data-city="Chandigarh">Best Restaurants in Chandigarh</button>
+                <button class="btn-text" data-city="Ahmedabad">Best Restaurants in Ahmedabad</button>
+                <button class="btn-text" data-city="Jaipur">Best Restaurants in Jaipur</button>
+                <button class="btn-text" data-city="Nagpur">Best Restaurants in Nagpur</button>
+                <button class="btn-text special">Show More</button>
+            </div>
+        </div>
+        <div class="txt-area">
+            <div class="cities-area">
+                <h1>Best Cuisines Near Me</h1>
+            </div>
+            <div class="restaurants">
+                <button class="btn-text" data-type="Chinese">Chinese Restaurant Near Me</button>
+                <button class="btn-text" data-type="South Indian">South Indian Restaurant Near Me</button>
+                <button class="btn-text" data-type="Indian">Indian Restaurant Near Me</button>
+                <button class="btn-text" data-type="Kerala">Kerala Restaurant Near Me</button>
+                <button class="btn-text" data-type="Korean">Korean Restaurant Near Me</button>
+                <button class="btn-text" data-type="North Indian">North Indian Restaurant Near Me</button>
+                <button class="btn-text" data-type="Sea Food">Sea Food Restaurant Near Me</button>
+                <button class="btn-text" data-type="Bengali">Bengali Restaurant Near Me</button>
+                <button class="btn-text" data-type="Punjabi">Punjabi Restaurant Near Me</button>
+                <button class="btn-text" data-type="Italian">Italian Restaurant Near Me</button>
+                <button class="btn-text" data-type="Andhra">Andhra Restaurant Near Me</button>
+                <button class="btn-text special">Show More</button>
+            </div>
+        </div>
+
+        <div class="explore">
+            <div class="head-explore">
+                <h1>
+                    Explore Every Restaurants Near Me
+                </h1>
+            </div>
+            <div class="txt-explore ">
+                <div class="txt-box explore-1">
+                    <p>Explore Restaurants Near Me</p>
+                </div>
+                <div class="txt-box explore-2">
+                    <p>Explore Top Rated Restaurants Near Me</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="border">
+
+        </div>
+        <div class="e1">
+            <div class="f1">
+                <div class="heading-download">
+                    <h1>For better experience,download the EatSure app now</h1>
+                </div>
+                <div class="ps">
+                    <a href="https://play.google.com/store/apps/details?id=com.done.faasos" target="_blank">
+                        <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/portal/m/play_store.png"
+                            alt="Google Play">
+                    </a>
+                </div>
+
+                <div class="as">
+                    <a href="https://apps.apple.com/in/app/eatsure-food-delivery/id808796222" target="_blank">
+                        <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/portal/m/app_store.png"
+                            alt="App Store">
+                    </a>
+                </div>
+            </div>
+            <div class="f2">
+                <div class="sl">
+                    <div class="png">
+                        <div class="sp">
+                            <img src="EatSure.jpg" alt="">
+                        </div>
+                        <div class="tp">
+                            <p>EatSure</p>
+                        </div>
+                    </div>
+                    <div class="cr">
+                        <p>© 2025 EatSure Limited</p>
+                    </div>
+                </div>
+                <div class="company">
+                    <p class="c">Company</p>
+                    <p class="cp">About Us</p>
+                    <p class="cp">EatSure Corporate</p>
+                    <p class="cp">Careers</p>
+                    <p class="cp">Team</p>
+                    <p class="cp">EatSure One</p>
+                    <p class="cp">EatSure Instamart</p>
+                    <p class="cp">EatSure Dineout</p>
+                    <p class="cp">EatSure Genie</p>
+                    <p class="cp">Minis</p>
+                    <p class="cp">Pyng</p>
+                </div>
+                <div class="contact">
+                    <div>
+                        <p class="cu">Contact Us</p>
+                        <p class="cup">Help & Support</p>
+                        <p class="cup">Partner with us</p>
+                        <p class="cup">Ride with us</p>
+                    </div>
+                    <div>
+                        <p class="cu">Legal</p>
+                        <p class="cup">Terms & Conditions</p>
+                        <p class="cup">cookie Policy</p>
+                        <p class="cup">Privacy Policy</p>
+                        <p class="cup">Investor Relations</p>
+                    </div>
+                </div>
+                <div class="available">
+                    <p class="apara">Available in:</p>
+                    <p class="ap">Bangalore</p>
+                    <p class="ap">Gurgaon</p>
+                    <p class="ap">Hyderabad</p>
+                    <p class="ap">Delhi</p>
+                    <p class="ap">Mumbai</p>
+                    <p class="ap">Pune</p>
+                    <div class="flex">
+                        <p>679 cities</p>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                </div>
+                <div class="life">
+                    <div class="life-div">
+                        <p class="lf">Life at EatSure</p>
+                        <p class="lp">Explore with EatSure</p>
+                        <p class="lp">EatSure News</p>
+                        <p class="lp">Snackables</p>
+                    </div>
+                    <div>
+                        <p class="lf">Social Links</p>
+                        <div class="fa-icons">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-pinterest"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- HELP SIDEBAR -->
+    <div id="overlay"></div>
+    <div id="helpSidebar" class="help-sidebar">
+        <div class="help-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Help & Support</h2>
+
+            <p>FAQs</p>
+            <p>About EatSure</p>
+            <p>Terms & Conditions</p>
+            <p>Privacy Policy</p>
+            <p>Party Orders</p>
+
+            <h3 class="highlight">Oven Story Franchise Enquiry <span class="new">NEW</span></h3>
+
+            <div class="call-box">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <p>We are here to help you.</p>
+                    <strong>Call us at 07304047007</strong>
+                </div>
+            </div>
+
+            <div class="logo-bottom">
+                <img src="EatSure.jpg" alt="EatSure">
+            </div>
+        </div>
+    </div>
+    <!-- LOCATION SIDEBAR -->
+    <div id="locationSidebar" class="location-sidebar">
+        <div class="location-content">
+
+            <span class="close-location">&times;</span>
+
+            <div class="loc-header">
+                <h2>Enter your location</h2>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Enter locality or street name">
+            </div>
+
+            <div class="gps">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <span>Use Current Location Using GPS</span>
+            </div>
+
+            <div class="loc-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Choose your location!</h3>
+                <p>And explore mouth watering delicious menu near your location!</p>
+            </div>
+
+        </div>
+    </div>
+    <div id="loginOverlay"></div>
+    <div id="loginModal" class="login-modal">
+        <div class="login-box">
+            <span class="close-login">&times;</span>
+            <h1 class="welcome">Welcome</h1>
+            <p class="sub-text">Enter your phone number to proceed</p>
+            <div class="phone-input">
+                <div class="country">
+                    🇮🇳 +91
+                </div>
+                <input type="text" placeholder="Enter Phone Number">
+            </div>
+            <button class="continue-btn">Continue</button>
+            <p class="terms">
+                By continuing you agree to our
+                <span>Terms of Use</span><br>
+                & <span>Privacy Policy</span>
+            </p>
+        </div>
+    </div>
+    <div id="foodOverlay"></div>
+    <div id="foodModal">
+        <span class="food-close">&times;</span>
+        <div class="food-container">
+            <div class="food-search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="foodInput" placeholder="What would you like to eat today?">
+            </div>
+
+            <div id="foodRecentWrapper">
+                <div class="recent-header">
+                    <h3>Recent Searches</h3>
+                    <span id="clearRecent">Clear All</span>
+                </div>
+                <div id="foodRecentList"></div>
+            </div>
+
+        </div>
+    </div>
+    <div id="locOverlay"></div>
+    <script src="script.js"></script>
+    <div id="cartOverlayBox" class="cart-overlay"></div>
+    <div id="cartModalBox" class="cart-modal">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span id="closeCartBox">&times;</span>
+        </div>
+        <div id="cartItemsList"></div>
+        <div class="cart-footer">
+            <button id="clearCartBtn">Clear Cart</button>
+        </div>
+    </div>
+</body>
+
+</html>
